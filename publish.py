@@ -1,8 +1,9 @@
 """
 alphammotive auto-publisher.
 
-Reads schedule.csv, publishes every approved post whose time has come
-(and is not older than CATCHUP_HOURS) to Instagram via the official
+Reads schedule.csv and, on each run, publishes the oldest approved post whose
+time has come (one per run, so missed posts queue up instead of being lost)
+to Instagram via the official
 Instagram Graph API (system-user token from the Alphammotive business
 portfolio), then records it in posted.json.
 
@@ -13,7 +14,6 @@ Env vars:
   GITHUB_REF_NAME   branch (set automatically)
   DRY_RUN=1         show what would be posted, call nothing
   CHECK=1           only verify the token and print the account name
-  CATCHUP_HOURS     how late a post may still go out (default 3)
   NOW               ISO time override, for testing only
 """
 import csv, json, os, sys, time, urllib.error, urllib.parse, urllib.request
@@ -25,8 +25,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SCHEDULE = os.path.join(HERE, "schedule.csv")
 POSTED = os.path.join(HERE, "posted.json")
 DRY = os.environ.get("DRY_RUN") == "1"
-CATCHUP = timedelta(hours=float(os.environ.get("CATCHUP_HOURS", "3")))
-MAX_PER_RUN = 2
 
 
 def call(method, path, params):
@@ -42,7 +40,14 @@ def call(method, path, params):
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.load(r)
     except urllib.error.HTTPError as e:  # never print the URL: it holds the token
-        sys.exit(f"Instagram API error {e.code} on {method} /{path}: {e.read().decode()[:600]}")
+        body = e.read().decode()[:600]
+        hint = ""
+        if "API access blocked" in body or "5258005" in body:
+            hint = ("\nMeta has blocked this developer account/app. Log in at developers.facebook.com and "
+                    "complete any 'Account confirmation' it asks for. Posts wait in the queue meanwhile.")
+        elif '"code":190' in body:
+            hint = "\nToken invalid or revoked: generate a new system-user token and update the secret."
+        sys.exit(f"Instagram API error {e.code} on {method} /{path}: {body}{hint}")
 
 
 def now_utc():
@@ -96,33 +101,34 @@ def main():
 
     posted = load_posted()
     now = now_utc()
-    due, missed = [], []
+    queue = []
     with open(SCHEDULE, newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
-            if row["approved"].strip().lower() != "yes" or row["post_no"] in posted:
+            row = {k.strip(): (v or "").strip() for k, v in row.items() if k}
+            if row["approved"].lower() != "yes" or row["post_no"] in posted:
                 continue
             at = datetime.fromisoformat(row["publish_at"]).astimezone(timezone.utc)
-            if at > now:
-                continue
-            (due if now - at <= CATCHUP else missed).append(row)
-
-    for row in missed:
-        print(f"SKIPPED post {row['post_no']}: scheduled {row['publish_at']}, more than "
-              f"{CATCHUP} ago. Give it a new time in schedule.csv to post it.")
-    if not due:
+            if at <= now:
+                queue.append((at, int(row["post_no"]), row))
+    if not queue:
         print(f"Nothing due at {now.isoformat(timespec='minutes')}.")
         return
 
-    ig_id = IG_USER_ID
-    for row in due[:MAX_PER_RUN]:
-        if DRY:
-            print(f"DRY RUN: would publish post {row['post_no']} ({row['file']}) from {image_url(row['file'])}")
-            continue
-        media_id = publish(ig_id, row)
-        posted[row["post_no"]] = {"media_id": media_id, "published_at": now.isoformat(timespec="seconds")}
-        save_posted(posted)
-        print(f"Published post {row['post_no']} as media {media_id}")
-
+    # Queue mode: publish the single oldest overdue post per run. If runs fail
+    # (e.g. Meta blocks the app), posts are delayed, never skipped or bunched.
+    queue.sort(key=lambda q: (q[0], q[1]))
+    at, _, row = queue[0]
+    late = now - at
+    if len(queue) > 1 or late > timedelta(hours=1):
+        print(f"Catching up: {len(queue)} post(s) overdue; publishing post {row['post_no']} "
+              f"(scheduled {row['publish_at']}).")
+    if DRY:
+        print(f"DRY RUN: would publish post {row['post_no']} ({row['file']}) from {image_url(row['file'])}")
+        return
+    media_id = publish(IG_USER_ID, row)
+    posted[row["post_no"]] = {"media_id": media_id, "published_at": now.isoformat(timespec="seconds")}
+    save_posted(posted)
+    print(f"Published post {row['post_no']} as media {media_id}")
 
 if __name__ == "__main__":
     main()
