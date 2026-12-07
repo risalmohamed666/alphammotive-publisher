@@ -1,22 +1,100 @@
 post_no,file,caption_file,publish_at,approved,first_line
-1,post01.jpg,post01_caption.txt,2026-11-25T17:00:00+04:00,yes,Motivation is a guest.
-2,post02.jpg,post02_caption.txt,2026-11-25T21:00:00+04:00,yes,Nobody is coming
-3,post03.jpg,post03_caption.txt,2026-11-26T04:30:00+04:00,yes,You don't rise
-4,post04.jpg,post04_caption.txt,2026-11-26T17:00:00+04:00,yes,Comfort is a slow
-5,post05.jpg,post05_caption.txt,2026-11-26T21:00:00+04:00,yes,You won't always
-6,post06.jpg,post06_caption.txt,2026-11-27T04:30:00+04:00,yes,The man you want
-7,post07.jpg,post07_caption.txt,2026-11-27T17:00:00+04:00,yes,Discipline is simply
-8,post08.jpg,post08_caption.txt,2026-11-27T21:00:00+04:00,yes,Don't wait
-9,post09.jpg,post09_caption.txt,2026-11-28T04:30:00+04:00,yes,Your future is decided
-10,post10.jpg,post10_caption.txt,2026-11-28T17:00:00+04:00,yes,"Small wins,"
-11,post11.jpg,post11_caption.txt,2026-11-28T21:00:00+04:00,yes,"If it matters,"
-12,post12.jpg,post12_caption.txt,2026-11-29T04:30:00+04:00,yes,Most people quit
-13,post13.jpg,post13_caption.txt,2026-11-29T17:00:00+04:00,yes,You can be tired
-14,post14.jpg,post14_caption.txt,2026-11-29T21:00:00+04:00,yes,Consistency
-15,post15.jpg,post15_caption.txt,2026-11-30T04:30:00+04:00,yes,Stop asking if
-16,post16.jpg,post16_caption.txt,2026-11-30T17:00:00+04:00,yes,The alarm is
-17,post17.jpg,post17_caption.txt,2026-11-30T21:00:00+04:00,yes,Silence the noise.
-18,post18.jpg,post18_caption.txt,2026-12-01T04:30:00+04:00,yes,You're not lazy.
-19,post19.jpg,post19_caption.txt,2026-12-01T17:00:00+04:00,yes,Every promise you
-20,post20.jpg,post20_caption.txt,2026-12-01T21:00:00+04:00,yes,Discipline feels like
-21,post21.jpg,post21_caption.txt,2026-12-02T04:30:00+04:00,yes,Do the work when
+22,post22.jpg,post22_caption.txt,2026-12-07T17:00:00+04:00,yes,The work doesn't care
+23,post23.jpg,post23_caption.txt,2026-12-07T21:00:00+04:00,yes,You're one decision
+24,post24.jpg,post24_caption.txt,2026-12-08T04:30:00+04:00,yes,Excuses sound
+25,post25.jpg,post25_caption.txt,2026-12-08T17:00:00+04:00,yes,A bad day is not
+26,post26.jpg,post26_caption.txt,2026-12-08T21:00:00+04:00,yes,Your phone gets
+27,post27.jpg,post27_caption.txt,2026-12-09T04:30:00+04:00,yes,Discipline isn't
+28,post28.jpg,post28_caption.txt,2026-12-09T17:00:00+04:00,yes,Nobody remembers
+29,post29.jpg,post29_caption.txt,2026-12-09T21:00:00+04:00,yes,Start before
+30,post30.jpg,post30_caption.txt,2026-12-10T04:30:00+04:00,yes,The gym. The desk.
+31,post31.jpg,post31_caption.txt,2026-12-10T17:00:00+04:00,yes,Comfort always says
+32,post32.jpg,post32_caption.txt,2026-12-10T21:00:00+04:00,yes,You don't need
+33,post33.jpg,post33_caption.txt,2026-12-11T04:30:00+04:00,yes,Starting is easy.
+34,post34.jpg,post34_caption.txt,2026-12-11T17:00:00+04:00,yes,Do it tired.
+35,post35.jpg,post35_caption.txt,2026-12-11T21:00:00+04:00,yes,You can't think
+36,post36.jpg,post36_caption.txt,2026-12-12T04:30:00+04:00,yes,Every skipped day
+37,post37.jpg,post37_caption.txt,2026-12-12T17:00:00+04:00,yes,Your standards
+38,post38.jpg,post38_caption.txt,2026-12-12T21:00:00+04:00,yes,Rest if you must.
+39,post39.jpg,post39_caption.txt,2026-12-13T04:30:00+04:00,yes,The hours
+40,post40.jpg,post40_caption.txt,2026-12-13T17:00:00+04:00,yes,Wake up
+41,post41.jpg,post41_caption.txt,2026-12-13T21:00:00+04:00,yes,Slow progress
+42,post42.jpg,post42_caption.txt,2026-12-14T04:30:00+04:00,yes,The man you want
+43,post43.jpg,post43_caption.txt,2026-12-14T17:00:00+04:00,yes,Stop negotiating
+44,post44.jpg,post44_caption.txt,2026-12-14T21:00:00+04:00,yes,Results are loud.
+45,post45.jpg,post45_caption.txt,2026-12-15T04:30:00+04:00,yes,Willpower runs out
+46,post46.jpg,post46_caption.txt,2026-12-15T17:00:00+04:00,yes,Your comfort zone
+47,post47.jpg,post47_caption.txt,2026-12-15T21:00:00+04:00,yes,Talent opens
+48,post48.jpg,post48_caption.txt,2026-12-16T04:30:00+04:00,yes,Five minutes
+49,post49.jpg,post49_caption.txt,2026-12-16T17:00:00+04:00,yes,You don't need
+50,post50.jpg,post50_caption.txt,2026-12-16T21:00:00+04:00,yes,The first step
+51,post51.jpg,post51_caption.txt,2026-12-17T04:30:00+04:00,yes,Strong men
+52,post52.jpg,post52_caption.txt,2026-12-17T17:00:00+04:00,yes,Not everyone
+53,post53.jpg,post53_caption.txt,2026-12-17T21:00:00+04:00,yes,Walk alone
+54,post54.jpg,post54_caption.txt,2026-12-18T04:30:00+04:00,yes,Protect your peace
+55,post55.jpg,post55_caption.txt,2026-12-18T17:00:00+04:00,yes,You don't have
+56,post56.jpg,post56_caption.txt,2026-12-18T21:00:00+04:00,yes,Loud people
+57,post57.jpg,post57_caption.txt,2026-12-19T04:30:00+04:00,yes,The less
+58,post58.jpg,post58_caption.txt,2026-12-19T17:00:00+04:00,yes,Being alone
+59,post59.jpg,post59_caption.txt,2026-12-19T21:00:00+04:00,yes,Respect yourself
+60,post60.jpg,post60_caption.txt,2026-12-20T04:30:00+04:00,yes,Calm is
+61,post61.jpg,post61_caption.txt,2026-12-20T17:00:00+04:00,yes,Your circle should
+62,post62.jpg,post62_caption.txt,2026-12-20T21:00:00+04:00,yes,Don't chase
+63,post63.jpg,post63_caption.txt,2026-12-21T04:30:00+04:00,yes,Not every battle
+64,post64.jpg,post64_caption.txt,2026-12-21T17:00:00+04:00,yes,Say less.
+65,post65.jpg,post65_caption.txt,2026-12-21T21:00:00+04:00,yes,You owe nobody
+66,post66.jpg,post66_caption.txt,2026-12-22T04:30:00+04:00,yes,Strength isn't
+67,post67.jpg,post67_caption.txt,2026-12-22T17:00:00+04:00,yes,Peace isn't the
+68,post68.jpg,post68_caption.txt,2026-12-22T21:00:00+04:00,yes,Stop explaining
+69,post69.jpg,post69_caption.txt,2026-12-23T04:30:00+04:00,yes,Your silence can't
+70,post70.jpg,post70_caption.txt,2026-12-23T17:00:00+04:00,yes,Some lessons
+71,post71.jpg,post71_caption.txt,2026-12-23T21:00:00+04:00,yes,Self-respect
+72,post72.jpg,post72_caption.txt,2026-12-24T04:30:00+04:00,yes,Discipline
+73,post73.jpg,post73_caption.txt,2026-12-24T17:00:00+04:00,yes,You don't need
+74,post74.jpg,post74_caption.txt,2026-12-24T21:00:00+04:00,yes,Anger is easy.
+75,post75.jpg,post75_caption.txt,2026-12-25T04:30:00+04:00,yes,Let them
+76,post76.jpg,post76_caption.txt,2026-12-25T17:00:00+04:00,yes,Your energy
+77,post77.jpg,post77_caption.txt,2026-12-25T21:00:00+04:00,yes,Don't shrink
+78,post78.jpg,post78_caption.txt,2026-12-26T04:30:00+04:00,yes,Calm minds make
+79,post79.jpg,post79_caption.txt,2026-12-26T17:00:00+04:00,yes,Solitude builds
+80,post80.jpg,post80_caption.txt,2026-12-26T21:00:00+04:00,yes,You become
+81,post81.jpg,post81_caption.txt,2026-12-27T04:30:00+04:00,yes,Quiet confidence
+82,post82.jpg,post82_caption.txt,2026-12-27T17:00:00+04:00,yes,Fewer words.
+83,post83.jpg,post83_caption.txt,2026-12-27T21:00:00+04:00,yes,"When they talk,"
+84,post84.jpg,post84_caption.txt,2026-12-28T04:30:00+04:00,yes,Be the calm
+85,post85.jpg,post85_caption.txt,2026-12-28T17:00:00+04:00,yes,Not everything
+86,post86.jpg,post86_caption.txt,2026-12-28T21:00:00+04:00,yes,You can be kind
+87,post87.jpg,post87_caption.txt,2026-12-29T04:30:00+04:00,yes,Patience isn't
+88,post88.jpg,post88_caption.txt,2026-12-29T17:00:00+04:00,yes,The strongest move
+89,post89.jpg,post89_caption.txt,2026-12-29T21:00:00+04:00,yes,Your mind is
+90,post90.jpg,post90_caption.txt,2026-12-30T04:30:00+04:00,yes,Overthinking
+91,post91.jpg,post91_caption.txt,2026-12-30T17:00:00+04:00,yes,A calm reply
+92,post92.jpg,post92_caption.txt,2026-12-30T21:00:00+04:00,yes,You don't have to
+93,post93.jpg,post93_caption.txt,2026-12-31T04:30:00+04:00,yes,Read more.
+94,post94.jpg,post94_caption.txt,2026-12-31T17:00:00+04:00,yes,The goal isn't
+95,post95.jpg,post95_caption.txt,2026-12-31T21:00:00+04:00,yes,Stillness
+96,post96.jpg,post96_caption.txt,2027-01-01T04:30:00+04:00,yes,Some doors close
+97,post97.jpg,post97_caption.txt,2027-01-01T17:00:00+04:00,yes,Your reputation
+98,post98.jpg,post98_caption.txt,2027-01-01T21:00:00+04:00,yes,Confidence
+99,post99.jpg,post99_caption.txt,2027-01-02T04:30:00+04:00,yes,You can't control
+100,post100.jpg,post100_caption.txt,2027-01-02T17:00:00+04:00,yes,Strength is quiet.
+101,post101.jpg,post101_caption.txt,2027-01-02T21:00:00+04:00,yes,Work hard today
+102,post102.jpg,post102_caption.txt,2027-01-03T04:30:00+04:00,yes,Don't just make
+103,post103.jpg,post103_caption.txt,2027-01-03T17:00:00+04:00,yes,Your parents won't
+104,post104.jpg,post104_caption.txt,2027-01-03T21:00:00+04:00,yes,A man with
+105,post105.jpg,post105_caption.txt,2027-01-04T04:30:00+04:00,yes,Legacy isn't what
+106,post106.jpg,post106_caption.txt,2027-01-04T17:00:00+04:00,yes,Your children won't
+107,post107.jpg,post107_caption.txt,2027-01-04T21:00:00+04:00,yes,Earn honestly.
+108,post108.jpg,post108_caption.txt,2027-01-05T04:30:00+04:00,yes,Success means
+109,post109.jpg,post109_caption.txt,2027-01-05T17:00:00+04:00,yes,Build something
+110,post110.jpg,post110_caption.txt,2027-01-05T21:00:00+04:00,yes,Before you ask
+111,post111.jpg,post111_caption.txt,2027-01-06T04:30:00+04:00,yes,Time is the one thing
+112,post112.jpg,post112_caption.txt,2027-01-06T17:00:00+04:00,yes,Be the man
+113,post113.jpg,post113_caption.txt,2027-01-06T21:00:00+04:00,yes,Purpose turns
+114,post114.jpg,post114_caption.txt,2027-01-07T04:30:00+04:00,yes,"Ten years from now,"
+115,post115.jpg,post115_caption.txt,2027-01-07T17:00:00+04:00,yes,Rich isn't
+116,post116.jpg,post116_caption.txt,2027-01-07T21:00:00+04:00,yes,Your name
+117,post117.jpg,post117_caption.txt,2027-01-08T04:30:00+04:00,yes,Small sacrifices
+118,post118.jpg,post118_caption.txt,2027-01-08T17:00:00+04:00,yes,Your work feeds
+119,post119.jpg,post119_caption.txt,2027-01-08T21:00:00+04:00,yes,The best inheritance
+120,post120.jpg,post120_caption.txt,2027-01-09T04:30:00+04:00,yes,Live so that
