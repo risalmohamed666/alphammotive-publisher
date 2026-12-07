@@ -74,6 +74,19 @@ def save_posted(data):
         json.dump(data, f, indent=2)
 
 
+def cleanup(posted):
+    """Delete image + caption files of posts already live on Instagram (it keeps its own copy)."""
+    removed = 0
+    for n in posted:
+        for f in (f"post{int(n):02d}.jpg", f"post{int(n):02d}_caption.txt"):
+            p = os.path.join(HERE, "posts", f)
+            if os.path.exists(p):
+                os.remove(p)
+                removed += 1
+    if removed:
+        print(f"Cleaned up {removed} file(s) of already-published posts.")
+
+
 def publish(ig_id, row):
     with open(os.path.join(HERE, "posts", row["caption_file"]), encoding="utf-8") as f:
         caption = f.read().strip()
@@ -100,6 +113,8 @@ def main():
         return
 
     posted = load_posted()
+    if not DRY:
+        cleanup(posted)
     now = now_utc()
     queue = []
     with open(SCHEDULE, newline="", encoding="utf-8") as f:
@@ -128,6 +143,7 @@ def main():
     media_id = publish(IG_USER_ID, row)
     posted[row["post_no"]] = {"media_id": media_id, "published_at": now.isoformat(timespec="seconds")}
     save_posted(posted)
+    cleanup(posted)
     print(f"Published post {row['post_no']} as media {media_id}")
 
 if __name__ == "__main__":
