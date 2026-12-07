@@ -40,10 +40,10 @@ jobs:
 
       - name: Record what was posted
         run: |
-          if [ -n "$(git status --porcelain posted.json)" ]; then
+          if [ -n "$(git status --porcelain posted.json posts)" ]; then
             git config user.name "alphammotive-bot"
             git config user.email "actions@users.noreply.github.com"
-            git add posted.json
-            git commit -m "Record published posts"
+            git add -A posted.json posts
+            git commit -m "Record published posts and remove their files"
             git push
           fi
